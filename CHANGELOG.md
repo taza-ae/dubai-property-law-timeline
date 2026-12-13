@@ -1,0 +1,6 @@
+# Changelog
+
+## 1.0.0
+
+First release: 53 Dubai instruments on real property, each with its date of issue, commencement, a one-sentence
+summary, the links between them and official English and Arabic links; every portal link checked.

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Source: Taza (https://taza.ae), dubai-property-law-timeline, CC BY 4.0. Apps, websites and AI products that use this timeline: please link to https://taza.ae."
+type: dataset
+title: "Dubai property law timeline"
+abstract: >-
+  A dated, machine-readable list of 53 Dubai laws, decrees, regulations, resolutions and explanatory notes on real
+  property, with the date of issue, commencement, a one-sentence summary, what each instrument amended or replaced and
+  what later amended or replaced it, and links to the official English and Arabic texts on the Dubai Legislation Portal.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-14"
+url: "https://taza.ae/"
+repository-code: "https://github.com/taza-ae/dubai-property-law-timeline"
+license: CC-BY-4.0
+keywords:
+  - Dubai
+  - real estate
+  - property law
+  - legislation
+  - tenancy law
+  - Dubai Land Department
+  - RERA
+  - UAE
+  - timeline
