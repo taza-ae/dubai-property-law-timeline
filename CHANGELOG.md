@@ -4,6 +4,7 @@
 
 - README: short FAQ, BibTeX and links to the rest of Taza's open data. No data changed.
 - New cover and share picture.
+- The chart has a version for dark mode.
 
 ## 1.0.0
 

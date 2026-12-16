@@ -16,7 +16,7 @@ about the city.
 This timeline pairs with [dubai-property-glossary](https://github.com/taza-ae/dubai-property-glossary), the English and
 Arabic words these laws use.
 
-<p align="center"><img src="img/timeline.svg" alt="Chart: Dubai property laws by subject and date of issue, 2006 to 2026" width="100%"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="img/timeline-dark.svg"><img src="img/timeline.svg" alt="Chart: Dubai property laws by subject and date of issue, 2006 to 2026" width="100%"></picture></p>
 
 ## Why this exists
 
