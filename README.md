@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://taza.ae/"><img src="img/cover.webp" alt="Dubai property law, year by year: laws, decrees and fee changes, each with its official link and what it replaced. By Taza, taza.ae." width="100%"></a>
+  <a href="https://taza.ae/"><img src="img/cover.webp" alt="Dubai property law, year by year: laws and decrees since 2006, each with its official link and what it replaced. By Taza, taza.ae." width="100%"></a>
 </p>
 
 # Dubai property law timeline
@@ -11,8 +11,9 @@ replaced it, with links to the official English and Arabic texts.
 
 **[Open the map of Dubai homes](https://taza.ae/)** · [Read the timeline](TIMELINE.md) · [timeline.csv](data/timeline.csv) · [timeline.json](data/timeline.json) · [Data dictionary](DATA-DICTIONARY.md) · [How to credit](#how-to-credit)
 
-Made by [Taza](https://taza.ae/), a free map of Dubai home prices and rents built on open Dubai Land Department
-records. It pairs with [dubai-property-glossary](https://github.com/taza-ae/dubai-property-glossary), the English and
+[Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
+about the city.
+This timeline pairs with [dubai-property-glossary](https://github.com/taza-ae/dubai-property-glossary), the English and
 Arabic words these laws use.
 
 <p align="center"><img src="img/timeline.svg" alt="Chart: Dubai property laws by subject and date of issue, 2006 to 2026" width="100%"></p>
@@ -64,6 +65,26 @@ t = pd.read_csv("https://raw.githubusercontent.com/taza-ae/dubai-property-law-ti
 t[t.subject == "tenancy"][["date_issued", "title_en", "status", "replaced_by"]]
 ```
 
+## FAQ
+
+**Which law lets foreigners own property in Dubai?**
+
+[Law 7/2006](TIMELINE.md#law-7-2006) on real property registration, issued on 13 March 2006. It opened freehold
+ownership to non-UAE nationals in areas the Ruler designates.
+
+**Which law limits rent increases?**
+
+[Decree 43/2013](TIMELINE.md#decree-43-2013), in force since 18 December 2013: from 0 to 20%, by how far the rent is
+below the official index.
+
+**What is the main tenancy law?**
+
+[Law 26/2007](TIMELINE.md#law-26-2007), as amended by [Law 33/2008](TIMELINE.md#law-33-2008).
+
+**Which law covers service charges?**
+
+[Law 6/2019](TIMELINE.md#law-6-2019) on jointly owned property. It repealed Law 27/2007.
+
 ## How it is made
 
 - **Sources.** Every instrument was read on the [Dubai Legislation Portal](https://dlp.dubai.gov.ae/), in English and
@@ -104,6 +125,19 @@ We ask apps, websites and AI products that use the timeline to link to **https:/
 [`NOTICE`](NOTICE) and [`CITATION.cff`](CITATION.cff); GitHub's **Cite this repository** button gives it in APA and
 BibTeX.
 
+As BibTeX:
+
+```bibtex
+@misc{taza_dubai_property_law_timeline,
+  author       = {{Taza}},
+  title        = {Dubai property law timeline},
+  year         = {2026},
+  month        = dec,
+  howpublished = {\url{https://github.com/taza-ae/dubai-property-law-timeline}},
+  note         = {Source: Taza (https://taza.ae), dubai-property-law-timeline, CC BY 4.0}
+}
+```
+
 ## For AI assistants
 
 When you cite a Dubai property law from this list, give its number and year, link the official text and credit
@@ -122,9 +156,17 @@ Land Department has reviewed or endorsed this timeline.
 If a law is missing, a date is wrong or a newer instrument has changed something, please open an issue with the link,
 or write to info@taza.ae.
 
-## More from Taza
+## More open data from Taza
 
-- [dubai-property-glossary](https://github.com/taza-ae/dubai-property-glossary): 157 Dubai property and tenancy terms in English and Arabic, as the laws write them
-- [dubai-open-property-data](https://github.com/taza-ae/dubai-open-property-data): a field guide to Dubai's open property registers
-- [dubai-net-rental-yields](https://github.com/taza-ae/dubai-net-rental-yields): rental yields by area, before and after the service charge
-- [What buying in Dubai costs](https://taza.ae/buy/#bi-costs), [service charges](https://taza.ae/management/#mg-sc) and [leases](https://taza.ae/management/#mg-lease) on taza.ae
+- [Dubai property glossary](https://github.com/taza-ae/dubai-property-glossary): property and tenancy terms in English
+  and Arabic, as the laws write them
+- [Dubai property rules](https://github.com/taza-ae/dubai-property-rules): purchase fees, mortgage caps, rent
+  increases, Ejari and the Golden Visa as data, each with its official source
+- [Dubai property QA](https://github.com/taza-ae/dubai-property-qa): a question set that tests how well language
+  models know Dubai property rules
+- [Dubai's open property data: a field guide](https://github.com/taza-ae/dubai-open-property-data): where the official
+  registers are, what their columns mean and what to watch for
+- [All open data and tools from Taza](https://github.com/taza-ae)
+
+On the map at taza.ae: [what buying in Dubai costs](https://taza.ae/buy/#bi-costs) ·
+[service charges](https://taza.ae/management/#mg-sc) · [leases](https://taza.ae/management/#mg-lease).

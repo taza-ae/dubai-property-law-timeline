@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- README: short FAQ, BibTeX and links to the rest of Taza's open data. No data changed.
+- New cover and share picture.
+
 ## 1.0.0
 
 First release: 53 Dubai instruments on real property, each with its date of issue, commencement, a one-sentence
