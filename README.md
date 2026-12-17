@@ -158,15 +158,15 @@ or write to info@taza.ae.
 
 ## More open data from Taza
 
-- [Dubai property glossary](https://github.com/taza-ae/dubai-property-glossary): property and tenancy terms in English
-  and Arabic, as the laws write them
+- [Dubai property glossary](https://github.com/taza-ae/dubai-property-glossary): property and tenancy terms in
+  English and Arabic, as the laws write them
 - [Dubai property rules](https://github.com/taza-ae/dubai-property-rules): purchase fees, mortgage caps, rent
   increases, Ejari and the Golden Visa as data, each with its official source
+- [Dubai's AED 2 million line](https://github.com/taza-ae/dubai-golden-visa-line): registered home sales just above
+  and just below the Golden Visa threshold, year by year
 - [Dubai property QA](https://github.com/taza-ae/dubai-property-qa): a question set that tests how well language
   models know Dubai property rules
-- [Dubai's open property data: a field guide](https://github.com/taza-ae/dubai-open-property-data): where the official
-  registers are, what their columns mean and what to watch for
-- [All open data and tools from Taza](https://github.com/taza-ae)
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 On the map at taza.ae: [what buying in Dubai costs](https://taza.ae/buy/#bi-costs) ·
 [service charges](https://taza.ae/management/#mg-sc) · [leases](https://taza.ae/management/#mg-lease).
