@@ -4,6 +4,8 @@
 
 # Dubai property law timeline
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25319327.svg)](https://doi.org/10.5281/zenodo.25319327)
+
 53 Dubai laws, decrees, regulations, resolutions and explanatory notes on real property, from the 2006 registration
 law that opened freehold ownership to the 2026 laws on building safety and shared housing. Each row gives the date of
 issue, when it came into force, what it changed in one sentence, what it amended or replaced and what later amended or
@@ -17,6 +19,8 @@ This timeline pairs with [dubai-property-glossary](https://github.com/taza-ae/du
 Arabic words these laws use.
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="img/timeline-dark.svg"><img src="img/timeline.svg" alt="Chart: Dubai property laws by subject and date of issue, 2006 to 2026" width="100%"></picture></p>
+
+**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25319327)
 
 ## Why this exists
 
@@ -134,6 +138,7 @@ As BibTeX:
   year         = {2026},
   month        = dec,
   howpublished = {\url{https://github.com/taza-ae/dubai-property-law-timeline}},
+  doi          = {10.5281/zenodo.25319327},
   note         = {Source: Taza (https://taza.ae), dubai-property-law-timeline, CC BY 4.0}
 }
 ```
