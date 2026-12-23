@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://taza.ae/"><img src="img/cover.webp" alt="Dubai property law, year by year: laws and decrees since 2006, each with its official link and what it replaced. By Taza, taza.ae." width="100%"></a>
+  <a href="https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-law-timeline&utm_content=readme-cover"><img src="img/cover.webp" alt="Dubai property law, year by year: laws and decrees since 2006, each with its official link and what it replaced. By Taza, taza.ae." width="100%"></a>
 </p>
 
 # Dubai property law timeline
@@ -13,7 +13,7 @@ replaced it, with links to the official English and Arabic texts.
 
 **[Open the map of Dubai homes](https://taza.ae/)** · [Read the timeline](TIMELINE.md) · [timeline.csv](data/timeline.csv) · [timeline.json](data/timeline.json) · [Data dictionary](DATA-DICTIONARY.md) · [How to credit](#how-to-credit)
 
-[Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
+[Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-law-timeline&utm_content=readme) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
 about the city.
 This timeline pairs with [dubai-property-glossary](https://github.com/taza-ae/dubai-property-glossary), the English and
 Arabic words these laws use.
@@ -171,7 +171,7 @@ or write to info@taza.ae.
   and just below the Golden Visa threshold, year by year
 - [Property rules of the seven emirates](https://github.com/taza-ae/uae-emirates-property-rules): ownership, fees,
   rent rises and notice side by side, each with its source
-- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
+- [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-law-timeline&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
-On the map at taza.ae: [what buying in Dubai costs](https://taza.ae/buy/#bi-costs) ·
-[service charges](https://taza.ae/management/#mg-sc) · [leases](https://taza.ae/management/#mg-lease).
+On the map at taza.ae: [what buying in Dubai costs](https://taza.ae/buy/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-law-timeline&utm_content=readme#bi-costs) ·
+[service charges](https://taza.ae/management/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-law-timeline&utm_content=readme#mg-sc) · [leases](https://taza.ae/management/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-law-timeline&utm_content=readme#mg-lease).
