@@ -106,7 +106,8 @@ below the official index.
 - **Links.** All 133 official links (portal pages, PDFs and legislation-book pages) answered when the list was made;
   run `python3 tools/validate.py --check-links` to check them again.
 - **Summaries** are one sentence in our own words. The laws are not copied here.
-- Two instruments are in Arabic only on the portal; their English titles are our translation and say so.
+- Three instruments are on the portal in Arabic only. For two of them the English title is our translation and says
+  so; for Law 27/2007 it comes from the Land Department's legislation book.
   The `note` column records anything we could not settle, such as files on the portal with misleading names.
 
 This is a guide to the official texts. It is not legal advice; the Arabic text of each instrument prevails.
