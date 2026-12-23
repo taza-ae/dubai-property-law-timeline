@@ -463,7 +463,7 @@
    "url_dld_compilation": "",
    "dld_compilation_pages": "",
    "url_archive": "https://web.archive.org/web/20210304152758/https://dlp.dubai.gov.ae/Legislation%20Ar%20Reference/2011/%D9%85%D8%B1%D8%B3%D9%88%D9%85%20%D8%B1%D9%82%D9%85%20(2)%20%D9%84%D8%B3%D9%86%D8%A9%202011.html",
-   "note": "Arabic only on dlp.dubai.gov.ae; English name guesses 404, so title_en is empty. Decree 43/2013 cites it in its preamble but has no repeal article, so repealed_by is left empty."
+   "note": "Arabic only on dlp.dubai.gov.ae; English name guesses 404, so title_en is our translation. Decree 43/2013 cites it in its preamble but has no repeal article, so replaced_by is left empty."
   },
   {
    "id": "reg-1-2011",
@@ -1408,7 +1408,7 @@
    "url_dld_compilation": "",
    "dld_compilation_pages": "",
    "url_archive": "",
-   "note": "English text not found on dlp.dubai.gov.ae (name guesses 404, no search hit). title_en left empty; in_force_date not computed (180 days after 12 Mar 2026 publication would need a counting rule)."
+   "note": "English text not found on dlp.dubai.gov.ae (name guesses 404, no search hit). title_en is our translation; in_force_date not computed (180 days after 12 Mar 2026 publication would need a counting rule)."
   },
   {
    "id": "note-art34-2026",
