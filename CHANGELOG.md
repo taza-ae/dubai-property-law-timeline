@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.2
+
+No law, date or link changed.
+
+- Notes: 20 notes rewritten in plain words. They say which text is meant where the Legislation Portal has two with the
+  same number, and which English titles are our translation.
+- `tools/validate.py` also compares the CSV with the JSON and reads the notes.
+- README: three instruments, not two, are on the portal in Arabic only.
+- A check that every file names the same release.
+
 ## 1.0.1
 
 - First release archived on Zenodo, with a DOI. No change in the data.
