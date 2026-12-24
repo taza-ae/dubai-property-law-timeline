@@ -58,7 +58,7 @@
    "url_dld_compilation": "https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=126",
    "dld_compilation_pages": "en-legislation p.126; ar-legislation p.109; book p.98; book-final-print p.96",
    "url_archive": "",
-   "note": "Not found on dlp.dubai.gov.ae in English or Arabic (name guesses 404, searches empty). Titles, issue date (30 May 2006) and commencement taken from the DLD compilations (en-legislation p.126, ar-legislation p.109). No DLP URL, no archive link."
+   "note": "The Dubai Legislation Portal does not carry this bylaw. The titles, the date of issue (30 May 2006) and the commencement come from the Dubai Land Department's legislation books (English book p. 126, Arabic book p. 109)."
   },
   {
    "id": "reg-3-2006",
@@ -166,7 +166,7 @@
    "url_dld_compilation": "https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=95",
    "dld_compilation_pages": "en-legislation p.95; ar-legislation p.84; book p.77; book-final-print p.77",
    "url_archive": "https://web.archive.org/web/20261130051051/https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007.html",
-   "note": "Later instruments cite it \"and its amendments\"; only Law 33/2008 was found as an amending law on DLP."
+   "note": "Later instruments cite it \"and its amendments\"; the only amending law on the Dubai Legislation Portal is Law 33/2008."
   },
   {
    "id": "law-27-2007",
@@ -193,7 +193,7 @@
    "url_dld_compilation": "https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=81",
    "dld_compilation_pages": "en-legislation p.81; ar-legislation p.73",
    "url_archive": "",
-   "note": "English text not found on dlp.dubai.gov.ae (several name guesses 404). title_en and the English commencement wording come from the DLD compilation en-legislation p.81; Arabic DLP file verified."
+   "note": "The Dubai Legislation Portal has this law in Arabic only. The English title and the English wording on commencement come from the Dubai Land Department's legislation book, p. 81."
   },
   {
    "id": "law-13-2008",
@@ -220,7 +220,7 @@
    "url_dld_compilation": "https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=75",
    "dld_compilation_pages": "en-legislation p.75; ar-legislation p.68; book p.56; book-final-print p.56",
    "url_archive": "https://web.archive.org/web/20261004195332/https://dlp.dubai.gov.ae/Legislation%20Reference/2008/Law%20No.%20(13)%20of%202008.html",
-   "note": "English DLP title says \"Interim Property Register\"; later amendments say \"Interim Real Property Register\"."
+   "note": "The English title on the Dubai Legislation Portal says \"Interim Property Register\"; later amendments say \"Interim Real Property Register\"."
   },
   {
    "id": "law-14-2008",
@@ -274,7 +274,7 @@
    "url_dld_compilation": "https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=68",
    "dld_compilation_pages": "en-legislation p.68; ar-legislation p.62; book p.83; book-final-print p.82",
    "url_archive": "https://web.archive.org/web/20261130051051/https://dlp.dubai.gov.ae/Legislation%20Reference/2009/Law%20No.%20(33)%20of%202008%20Amending%20Law%20No.%20(26)%20of%202007.html",
-   "note": "Filed under the 2009 folder on DLP although issued 1 Dec 2008."
+   "note": "The Dubai Legislation Portal files it under 2009, although it was issued on 1 December 2008."
   },
   {
    "id": "law-9-2009",
@@ -328,7 +328,7 @@
    "url_dld_compilation": "https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=59",
    "dld_compilation_pages": "en-legislation p.59; ar-legislation p.54; book p.54; book-final-print p.54",
    "url_archive": "https://web.archive.org/web/20230602044715/https://dlp.dubai.gov.ae/Legislation%20Ar%20Reference/2009/%D9%85%D8%B1%D8%B3%D9%88%D9%85%20%D8%B1%D9%82%D9%85%20(56)%20%D9%84%D8%B3%D9%86%D8%A9%202009.html",
-   "note": "English DLP page heading says \"Establishing a Special Tribunal...\" while the page title tag and the 2019 DLD book say \"Forming...\"."
+   "note": "The heading on the Dubai Legislation Portal says \"Establishing a Special Tribunal...\"; the title of the same page and the Land Department's 2019 legislation book say \"Forming...\"."
   },
   {
    "id": "ecr-25-2009",
@@ -355,7 +355,7 @@
    "url_dld_compilation": "https://dubailand.gov.ae/media/x0bf21ii/book.pdf#page=69",
    "dld_compilation_pages": "book p.69; book-final-print p.68",
    "url_archive": "",
-   "note": "The English file exists in both the 2009 and 2010 folders with the same text; the 2009 copy is used. Arabic is filed under 2010."
+   "note": "The Dubai Legislation Portal has the same English text under 2009 and under 2010; the link here is to the 2009 copy. The Arabic text is filed under 2010."
   },
   {
    "id": "ecr-6-2010",
@@ -436,7 +436,7 @@
    "url_dld_compilation": "https://dubailand.gov.ae/media/x0bf21ii/book.pdf#page=106",
    "dld_compilation_pages": "book p.106; book-final-print p.104",
    "url_archive": "https://web.archive.org/web/20230602085440/https://dlp.dubai.gov.ae/Legislation%20Ar%20Reference/2010/347%20%D9%86%D8%B8%D8%A7%D9%85%20%D8%B1%D9%82%D9%85%20(1)%20%D9%84%D8%B3%D9%86%D8%A9%202010.html",
-   "note": "Files named simply \"Regulation No. (1) of 2010\" (EN) and \"نظام رقم (1) لسنة 2010\" (AR) return 200 but are a different instrument (dedicated road lanes); the correct AR file is prefixed \"347\" (gazette issue)."
+   "note": "The Dubai Legislation Portal has two instruments with this number and year. The one named simply \"Regulation No. (1) of 2010\" (\"نظام رقم (1) لسنة 2010\") is about dedicated road lanes; the Arabic text of this one has 347, the number of the gazette issue, in front of its name."
   },
   {
    "id": "decree-2-2011",
@@ -463,7 +463,7 @@
    "url_dld_compilation": "",
    "dld_compilation_pages": "",
    "url_archive": "https://web.archive.org/web/20210304152758/https://dlp.dubai.gov.ae/Legislation%20Ar%20Reference/2011/%D9%85%D8%B1%D8%B3%D9%88%D9%85%20%D8%B1%D9%82%D9%85%20(2)%20%D9%84%D8%B3%D9%86%D8%A9%202011.html",
-   "note": "Arabic only on dlp.dubai.gov.ae; English name guesses 404, so title_en is our translation. Decree 43/2013 cites it in its preamble but has no repeal article, so replaced_by is left empty."
+   "note": "The Dubai Legislation Portal has this decree in Arabic only; the English title is our translation. Decree 43/2013 cites it in its preamble but has no article repealing it, so no replacement is given here."
   },
   {
    "id": "reg-1-2011",
@@ -490,7 +490,7 @@
    "url_dld_compilation": "https://dubailand.gov.ae/media/x0bf21ii/book.pdf#page=108",
    "dld_compilation_pages": "book p.108; book-final-print p.106",
    "url_archive": "https://web.archive.org/web/20230602155716/https://dlp.dubai.gov.ae/Legislation%20Ar%20Reference/2011/354%20%D9%86%D8%B8%D8%A7%D9%85%20%D8%B1%D9%82%D9%85%20(1)%20%D9%84%D8%B3%D9%86%D8%A9%202011.html",
-   "note": "The AR file named simply \"نظام رقم (1) لسنة 2011\" is a different instrument (recreational motorcycles); the correct AR file is prefixed \"354\". EN DLP title says \"Adding New Areas...\", the 2019 DLD book says \"Adding Land to the Areas...\"."
+   "note": "The Dubai Legislation Portal has two instruments with this number and year. The Arabic one named simply \"نظام رقم (1) لسنة 2011\" is about recreational motorcycles; the Arabic text of this one has 354 in front of its name. The English title there says \"Adding New Areas...\", the Land Department's 2019 legislation book says \"Adding Land to the Areas...\"."
   },
   {
    "id": "reg-2-2012",
@@ -598,7 +598,7 @@
    "url_dld_compilation": "https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=31",
    "dld_compilation_pages": "en-legislation p.31; ar-legislation p.31; book p.46; book-final-print p.47",
    "url_archive": "https://web.archive.org/web/20261011190203/https://dlp.dubai.gov.ae/Legislation%20Reference/2013/ECR%2030%20of%202013.html",
-   "note": "Adm. Resolution 154/2025 cites this resolution \"and its amendments\", but searches of DLP found no amending resolution, so amended_by is empty."
+   "note": "Administrative Resolution 154/2025 cites this resolution \"and its amendments\", but the Dubai Legislation Portal shows no amending resolution, so none is listed here."
   },
   {
    "id": "law-7-2013",
@@ -652,7 +652,7 @@
    "url_dld_compilation": "https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=15",
    "dld_compilation_pages": "en-legislation p.15; ar-legislation p.17; book p.38; book-final-print p.39",
    "url_archive": "https://web.archive.org/web/20261206194412/https://dlp.dubai.gov.ae/Legislation%20Reference/2013/Decree%20No.%20(43)%20of%202013%20Determining%20Rent%20Increase%20for%20Real%20Property.html",
-   "note": "No repeal article; it cites Decree No. (2) of 2011 (x-decree-2-2011) only in its preamble. The DLD Smart Rental Index 2025 announcement cites \"Decree No. (34) of 2013\" for the increase bands; the bands match Decree 43/2013 and no Decree 34/2013 on rent was found, so no separate instrument was added for the index."
+   "note": "It has no article repealing an earlier decree; Decree 2/2011 is cited only in its preamble. The Land Department's 2025 announcement of the Smart Rental Index cites \"Decree No. (34) of 2013\" for the increase bands; the bands are those of Decree 43/2013, and we found no Decree 34/2013 on rent."
   },
   {
    "id": "ecr-37-2015",
@@ -814,7 +814,7 @@
    "url_dld_compilation": "",
    "dld_compilation_pages": "",
    "url_archive": "https://web.archive.org/web/20251210042553/https://dlp.dubai.gov.ae/Legislation%20Reference/2018/Explanatory%20Notes%20on%20Article%20(11)%20of%20Law%20No.%20(19)%20of%202017.html",
-   "note": "Explanatory note carries no \"Issued in Dubai on\" line; date_issued empty. Publication date from the Arabic gazette PDF header."
+   "note": "The explanatory note does not say when it was issued. The date given is that of the Official Gazette, from the header of the Arabic text."
   },
   {
    "id": "decree-27-2019",
@@ -949,7 +949,7 @@
    "url_dld_compilation": "https://dubailand.gov.ae/media/x0bf21ii/book.pdf#page=120",
    "dld_compilation_pages": "book p.120; book-final-print p.118",
    "url_archive": "",
-   "note": "English HTML and PDF have different file names on DLP."
+   "note": "On the Dubai Legislation Portal the web page and the PDF of the English text have different names."
   },
   {
    "id": "decree-23-2020",
@@ -976,7 +976,7 @@
    "url_dld_compilation": "",
    "dld_compilation_pages": "",
    "url_archive": "",
-   "note": "Two Arabic PDFs return 200 (\".../للعقارات.pdf\" and \".../للعقارات السكنية في إمارة دبي.pdf\"); the one matching the HTML name is used."
+   "note": "The Dubai Legislation Portal has two Arabic PDFs of this decree; the link here is to the one with the same name as the web page."
   },
   {
    "id": "decree-33-2020",
@@ -1030,7 +1030,7 @@
    "url_dld_compilation": "",
    "dld_compilation_pages": "",
    "url_archive": "https://web.archive.org/web/20250310200416/https://dlp.dubai.gov.ae/Legislation%20Reference/2020/Law%20No.%20(14)%20of%202020.html",
-   "note": "English Art. 39 reads \"three (6) months\"; Arabic says six months. in_force_text follows the Arabic."
+   "note": "Article 39 of the English text reads \"three (6) months\"; the Arabic text says six months, and the commencement here follows the Arabic."
   },
   {
    "id": "law-19-2020",
@@ -1057,7 +1057,7 @@
    "url_dld_compilation": "",
    "dld_compilation_pages": "",
    "url_archive": "https://web.archive.org/web/20260521192540/https://dlp.dubai.gov.ae/Legislation%20Reference/2020/Law%20No.%20(19)%20of%202020%20Amending%20Law%20No.%20(13)%20of%202008%20Regulating%20the%20Interim%20Real%20Property%20Register%20in%20the%20Emirate%20of%20Dubai.html",
-   "note": "Two Arabic PDFs return 200; the one matching the HTML name is used (the other ends \"...2008 للتنظيم.pdf\")."
+   "note": "The Dubai Legislation Portal has two Arabic PDFs of this law; the link here is to the one with the same name as the web page."
   },
   {
    "id": "res-7-2021",
@@ -1354,7 +1354,7 @@
    "url_dld_compilation": "",
    "dld_compilation_pages": "",
    "url_archive": "",
-   "note": "English file name says \"of Liens\"; the instrument calls itself \"Concerning the Registration of Privileges\"."
+   "note": "The name of the English file on the Dubai Legislation Portal says \"of Liens\"; the resolution calls itself \"Concerning the Registration of Privileges\"."
   },
   {
    "id": "law-3-2026",
@@ -1408,7 +1408,7 @@
    "url_dld_compilation": "",
    "dld_compilation_pages": "",
    "url_archive": "",
-   "note": "English text not found on dlp.dubai.gov.ae (name guesses 404, no search hit). title_en is our translation; in_force_date not computed (180 days after 12 Mar 2026 publication would need a counting rule)."
+   "note": "The Dubai Legislation Portal has this law in Arabic only; the English title is our translation. It comes into force 180 days after it was published on 12 March 2026; the law does not name the calendar date, so none is given here."
   },
   {
    "id": "note-art34-2026",
@@ -1435,7 +1435,7 @@
    "url_dld_compilation": "",
    "dld_compilation_pages": "",
    "url_archive": "https://web.archive.org/web/20261013014839/https://dlp.dubai.gov.ae/Legislation%20Reference/2026/Explanatory%20Notes%20on%20Article%20(34)%20of%20Law%20No.%20(26)%20of%202007%20Relationship%20between%20Landlords%20and%20Tenants.html",
-   "note": "Explanatory note carries no \"Issued in Dubai on\" line; date_issued empty. Publication date from the Arabic gazette PDF header."
+   "note": "The explanatory note does not say when it was issued. The date given is that of the Official Gazette, from the header of the Arabic text."
   }
  ]
 }

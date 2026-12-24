@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Check data/timeline.csv: required fields, dates, ids, and that every amends / amended_by / replaced_by / related
-reference points to an existing row and is mirrored on the other side.
+reference points to an existing row and is mirrored on the other side; timeline.json holds the same rows; the notes
+are written for readers.
 With --check-links, also fetch every official link (English, Arabic, DLD book) and report any that does not answer
 with HTTP 200; add --archive to fetch the Wayback Machine copies too. Standard library only. MIT licence, see tools/LICENSE."""
-import csv, os, re, sys, urllib.request
+import csv, json, os, re, sys, urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 rows = list(csv.DictReader(open(os.path.join(ROOT, 'data', 'timeline.csv'), encoding='utf-8')))
 by = {r['id']: r for r in rows}; bad = []
@@ -25,6 +26,18 @@ for r in rows:
         for t in filter(None, r[f].split(';')):
             if t not in by: bad.append(f'{i}: {f} -> {t} is not a row'); continue
             if back and i not in by[t][back].split(';'): bad.append(f'{i}: {f} -> {t} is not mirrored in {t}.{back}')
+# the two editions hold the same rows
+with open(os.path.join(ROOT, 'data', 'timeline.json'), encoding='utf-8') as f:
+    same = [v for v in json.load(f).values() if isinstance(v, list) and v and isinstance(v[0], dict)][0]
+if [r['id'] for r in rows] != [r['id'] for r in same]: bad.append('timeline.csv and timeline.json list different rows')
+for r, j in zip(rows, same):
+    for f in ('title_en', 'title_ar', 'date_issued', 'what_changed', 'in_force', 'status', 'note'):
+        if r[f] != (j.get(f) or ''): bad.append(f'{r["id"]}: {f} differs between timeline.csv and timeline.json')
+# a note is written for the reader: no answer codes, file handling or column names
+OURS = re.compile(r'\b(?:40[0-9]|200|guess\w*|scrap\w*|crawl\w*|search hit|HTML|DLP)\b|\b[a-z]+_[a-z_]+\b|\bx-[a-z]', re.I)
+for r in rows:
+    m = OURS.search(r['note'])
+    if m: bad.append(f'{r["id"]}: working note "{m.group(0)}" in the note')
 if '--check-links' in sys.argv:
     urls = sorted({(r['id'], r[f]) for r in rows for f in ('url_en', 'url_ar', 'url_dld_compilation') + (('url_archive',) if '--archive' in sys.argv else ()) if r[f]})
     for i, u in urls:

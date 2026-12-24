@@ -108,7 +108,7 @@ below the official index.
 - **Summaries** are one sentence in our own words. The laws are not copied here.
 - Three instruments are on the portal in Arabic only. For two of them the English title is our translation and says
   so; for Law 27/2007 it comes from the Land Department's legislation book.
-  The `note` column records anything we could not settle, such as files on the portal with misleading names.
+- The `note` column records what we could not settle and what to watch for, such as two texts on the portal with the same number.
 
 This is a guide to the official texts. It is not legal advice; the Arabic text of each instrument prevails.
 
